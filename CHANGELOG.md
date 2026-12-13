@@ -5,6 +5,8 @@ All notable changes to this package are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-13
+
 ### Added
 
 - A read-only MCP server for the public forum, off by default: `list_forums`, `search_threads` and `read_thread`, answered as a signed-out visitor, throttled by address (an IPv6 /64 counts as one).
